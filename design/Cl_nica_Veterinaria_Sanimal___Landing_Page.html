@@ -1,0 +1,932 @@
+<!DOCTYPE html><html lang="es" class="scroll-smooth"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Clínica Veterinaria Sanimal — Chía, Cundinamarca | Urgencias 24 Horas</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="f65ff431090d0629===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#1B5E6F',
+        'on-primary': '#FFFFFF',
+        'primary-soft': '#2A7B8E',
+        'on-primary-soft': '#FFFFFF',
+        'primary-container': '#DBF5FF',
+        'on-primary-container': '#003642',
+        'accent': '#F5A623',
+        'on-accent': '#102A36',
+        'accent-container': '#FFEEDD',
+        'on-accent-container': '#452B00',
+        'surface': '#FFFFFF',
+        'surface-ice': '#F2F8F9',
+        'surface-container': '#EAF2F6',
+        'on-surface': '#102A36',
+        'on-surface-variant': '#4A6572',
+        'outline': '#BFC8CB',
+        'outline-soft': '#DDE4E5',
+        'whatsapp': '#1E8E5A',
+        'on-whatsapp': '#121212',
+        'success': '#1E8E5A',
+        'on-success': '#121212',
+      },
+      borderRadius: {
+        'sm': '12px',
+        'DEFAULT': '16px',
+        'md': '20px',
+        'lg': '24px',
+        'xl': '32px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section-sm': '48px',
+        'section-lg': '80px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'headline': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'title': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'body': ['"DM Sans"', 'sans-serif'],
+        'label': ['"DM Sans"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['48px', { lineHeight: '56px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.3px', fontWeight: '700' }],
+        'headline-lg-mobile': ['26px', { lineHeight: '32px', letterSpacing: '-0.2px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '32px', fontWeight: '600' }],
+        'title-lg': ['20px', { lineHeight: '28px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', fontWeight: '600' }],
+        'body-lg': ['18px', { lineHeight: '28px', fontWeight: '400' }],
+        'body-md': ['16px', { lineHeight: '24px', fontWeight: '400' }],
+        'body-sm': ['14px', { lineHeight: '20px', fontWeight: '400' }],
+        'label-lg': ['15px', { lineHeight: '20px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.3px', fontWeight: '600' }],
+      },
+      transitionDuration: {
+        'state-change': '180ms',
+        'surface-enter': '280ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&amp;family=Plus+Jakarta+Sans:wght@600;700;800&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+    .shadow-organic {
+      box-shadow: 0 14px 36px -10px rgba(16, 42, 54, 0.08);
+    }
+    .shadow-organic-lg {
+      box-shadow: 0 24px 48px -12px rgba(27, 94, 111, 0.14);
+    }
+    .organic-hero-shape {
+      border-radius: 46% 54% 48% 52% / 44% 46% 54% 56%;
+    }
+    .organic-arch-shape {
+      border-radius: 48% 52% 28% 28% / 38% 38% 18% 18%;
+    }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased selection:bg-accent-container selection:text-on-accent-container">
+  <div class="min-h-screen flex flex-col">
+
+    <!-- 1. BARRA SUPERIOR (NAVBAR) -->
+    <header class="sticky top-0 z-40 px-gutter-md sm:px-gutter-lg pt-gutter-md">
+      <div class="max-w-7xl mx-auto bg-surface rounded-full shadow-organic px-gutter-lg py-gutter-sm flex items-center justify-between gap-gutter-md">
+        <a href="#inicio" class="flex items-center gap-gutter-sm shrink-0 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary rounded-full">
+          <div class="w-10 h-10 rounded-full bg-primary text-on-primary flex items-center justify-center shrink-0">
+            <span class="material-symbols-outlined" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">pets</span>
+          </div>
+          <div class="flex flex-col">
+            <span class="font-headline text-title-md text-on-surface leading-tight" data-design-text-token="title-md">Clínica Veterinaria Sanimal</span>
+            <span class="font-body text-label-sm text-on-surface-variant" data-design-text-token="label-sm">Chía, Cundinamarca</span>
+          </div>
+        </a>
+
+        <nav aria-label="Navegación principal" class="hidden lg:flex items-center gap-gutter-lg">
+          <a href="#servicios" class="font-label text-label-lg text-on-surface-variant hover:text-primary transition-colors duration-state-change" data-design-text-token="label-lg">Servicios</a>
+          <a href="#nuestra-clinica" class="font-label text-label-lg text-on-surface-variant hover:text-primary transition-colors duration-state-change" data-design-text-token="label-lg">Nuestra Clínica</a>
+          <a href="#galeria" class="font-label text-label-lg text-on-surface-variant hover:text-primary transition-colors duration-state-change" data-design-text-token="label-lg">Galería</a>
+          <a href="#agendar" class="font-label text-label-lg text-on-surface-variant hover:text-primary transition-colors duration-state-change" data-design-text-token="label-lg">Agendar Cita</a>
+          <a href="#ubicacion" class="font-label text-label-lg text-on-surface-variant hover:text-primary transition-colors duration-state-change" data-design-text-token="label-lg">Ubicación</a>
+        </nav>
+
+        <div class="flex items-center gap-gutter-sm">
+          <!-- COMPONENT: button-secondary -->
+          <a href="tel:+573144939225" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center gap-gutter-xs px-gutter-md sm:px-gutter-lg py-gutter-sm rounded-full bg-primary text-on-primary font-label text-label-lg shadow-sm hover:bg-primary-soft hover:-translate-y-0.5 transition-all duration-state-change whitespace-nowrap">
+            <span class="material-symbols-outlined text-title-md" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">emergency</span>
+            <span data-design-text-token="label-lg">Urgencias 24h</span>
+          </a>
+
+          <button id="mobile-menu-btn" type="button" aria-label="Abrir menú de navegación" aria-expanded="false" aria-controls="mobile-menu" class="lg:hidden inline-flex items-center justify-center w-10 h-10 rounded-full bg-surface-ice text-primary hover:bg-primary-container transition-colors duration-state-change">
+            <span class="material-symbols-outlined" aria-hidden="true">menu</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Menú móvil desplegable -->
+      <div id="mobile-menu" hidden class="lg:hidden max-w-7xl mx-auto mt-gutter-sm bg-surface rounded-xl shadow-organic p-gutter-lg">
+        <nav aria-label="Navegación móvil" class="flex flex-col gap-gutter-md">
+          <a href="#servicios" class="mobile-nav-link font-label text-label-lg text-on-surface hover:text-primary py-gutter-xs" data-design-text-token="label-lg">Servicios</a>
+          <a href="#nuestra-clinica" class="mobile-nav-link font-label text-label-lg text-on-surface hover:text-primary py-gutter-xs" data-design-text-token="label-lg">Nuestra Clínica</a>
+          <a href="#galeria" class="mobile-nav-link font-label text-label-lg text-on-surface hover:text-primary py-gutter-xs" data-design-text-token="label-lg">Galería</a>
+          <a href="#agendar" class="mobile-nav-link font-label text-label-lg text-on-surface hover:text-primary py-gutter-xs" data-design-text-token="label-lg">Agendar Cita</a>
+          <a href="#ubicacion" class="mobile-nav-link font-label text-label-lg text-on-surface hover:text-primary py-gutter-xs" data-design-text-token="label-lg">Ubicación</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="flex-1">
+      <!-- 1. HERO DE ALTO IMPACTO -->
+      <section id="inicio" class="bg-surface pt-gutter-xl pb-section-sm lg:pt-section-sm lg:pb-section-lg overflow-hidden">
+        <div class="max-w-7xl mx-auto px-page-margin sm:px-gutter-xl">
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl lg:gap-section-sm items-center">
+            <!-- Columna Izquierda -->
+            <div class="lg:col-span-6 flex flex-col items-start gap-gutter-lg">
+              <!-- COMPONENT: badge-status -->
+              <span data-component-id="badge-status" data-component-type="badge" data-component-variant="status" role="status" class="inline-flex items-center gap-gutter-sm px-gutter-md py-gutter-sm rounded-full bg-surface-ice text-primary font-label text-label-sm">
+                <span class="w-2 h-2 rounded-full bg-whatsapp shrink-0" aria-hidden="true"></span>
+                <span data-design-text-token="label-sm">Atención en Chía, Cundinamarca • Urgencias 24/7</span>
+              </span>
+
+              <h1 class="font-headline text-display-lg-mobile lg:text-display-lg text-on-surface text-balance" data-design-text-token="display-lg">
+                Cuidamos la vida y felicidad de quienes no tienen voz, pero sí todo tu amor
+              </h1>
+
+              <p class="font-body text-body-lg text-on-surface-variant max-w-prose text-pretty" data-design-text-token="body-lg">
+                Medicina veterinaria ética y profesional para mascotas convencionales, exóticas y animales de granja en Chía.
+              </p>
+
+              <div class="flex flex-wrap items-center gap-gutter-md pt-gutter-xs">
+                <!-- COMPONENT: button-primary -->
+                <a href="#agendar" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-xl py-gutter-md rounded-full bg-accent text-on-accent font-label text-label-lg shadow-organic hover:-translate-y-0.5 hover:shadow-organic-lg transition-all duration-state-change">
+                  <span class="material-symbols-outlined text-title-lg" aria-hidden="true">calendar_month</span>
+                  <span data-design-text-token="label-lg">Agendar Cita Ahora</span>
+                </a>
+
+                <!-- COMPONENT: button-with-icon -->
+                <a href="https://wa.me/573144939225?text=Hola%20Cl%C3%ADnica%20Veterinaria%20Sanimal%2C%20necesito%20informaci%C3%B3n%20para%20mi%20mascota." target="_blank" rel="noopener noreferrer" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-xl py-gutter-md rounded-full bg-primary text-on-primary font-label text-label-lg shadow-organic hover:bg-primary-soft hover:-translate-y-0.5 transition-all duration-state-change">
+                  <svg class="w-5 h-5 fill-current shrink-0" viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="M12.031 2c-5.516 0-9.969 4.453-9.969 9.969 0 1.766.469 3.484 1.344 5l-1.406 5.156 5.281-1.375c1.469.797 3.109 1.219 4.75 1.219 5.516 0 9.969-4.453 9.969-9.969S17.547 2 12.031 2zm5.813 14.125c-.25.703-1.438 1.344-2 1.422-.516.078-1.188.109-1.922-.125-.453-.141-1.031-.344-1.766-.656-3.094-1.328-5.109-4.453-5.266-4.656-.156-.203-1.266-1.688-1.266-3.219 0-1.531.797-2.281 1.078-2.594.281-.313.625-.391.828-.391.203 0 .422.016.609.016.188 0 .453-.078.703.531.266.641.891 2.188.969 2.344.078.156.125.344.016.547-.094.203-.156.344-.313.516-.156.188-.328.406-.469.547-.156.156-.328.328-.141.641.188.313.844 1.391 1.813 2.25 1.25 1.109 2.297 1.453 2.609 1.609.313.156.5.125.688-.078.188-.219.797-.938 1.016-1.266.219-.313.438-.266.734-.156.297.109 1.906.906 2.234 1.063.328.156.547.234.625.375.078.141.078.813-.172 1.516z"></path>
+                  </svg>
+                  <span data-design-text-token="label-lg">Hablar por WhatsApp</span>
+                </a>
+              </div>
+            </div>
+
+            <!-- Columna Derecha: Foto en forma orgánica + Tarjeta flotante -->
+            <div class="lg:col-span-6 relative flex justify-center">
+              <div class="relative w-full max-w-lg">
+                <!-- Fondo orgánico suave detrás de la imagen -->
+                <div class="absolute -inset-4 bg-surface-ice organic-hero-shape -z-10" aria-hidden="true"></div>
+
+                <div class="overflow-hidden organic-hero-shape shadow-organic-lg bg-surface-ice aspect-[4/3]">
+                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrBL2x1h50K7iFwao1qem0ZU3KzHUY8V_0bv04Ml-rpumgXxu6yamJDbxMDqJa3oYMDfPpCFTfna76ge0xftHTXj_Wef08wgX_kT-k3X33THcoAXUno366PDBOPGzSIEWteeZOIXNDTeOsmzjmY-1XhznrFkOoDonHCfSgWIzSs8z9Xsc5oEkzl77lLwfdqxaVFDpcnEPY7Rd7gJhrwb25OzBIMqktgOjCDH0FjZPdAPzq3z5fO7" alt="Médico veterinario de Clínica Sanimal sonriendo junto a un perro feliz y un gato tranquilo" class="w-full h-full object-cover" data-stitch-original-src="cba6dd01b3df1f5b===../../images/hero_vet_pets.jpg">
+                </div>
+
+                <!-- Tarjeta flotante de confianza -->
+                <div class="mt-gutter-md sm:mt-0 sm:absolute sm:-bottom-4 sm:left-4 sm:right-4 lg:left-6 lg:right-auto bg-surface rounded-xl shadow-organic px-gutter-lg py-gutter-md flex items-center gap-gutter-md">
+                  <span data-component-id="badge-numeric" data-component-type="badge" data-component-variant="numeric" class="inline-flex items-center justify-center px-gutter-md py-gutter-xs rounded-full bg-accent text-on-accent font-label text-label-lg tabular-nums shrink-0">
+                    <span data-design-text-token="label-lg">4.9 ★</span>
+                  </span>
+                  <div>
+                    <p class="font-title text-title-md text-on-surface" data-design-text-token="title-md">Excelencia en Chía</p>
+                    <p class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">+10 años cuidando vidas</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Separador orgánico suave -->
+      <div class="bg-surface text-surface-ice leading-none" aria-hidden="true">
+        <svg class="w-full h-10 sm:h-16 block" viewBox="0 0 1440 80" preserveAspectRatio="none">
+          <path fill="currentColor" d="M0,32 C320,84 680,0 1080,48 C1260,68 1380,44 1440,32 L1440,80 L0,80 Z"></path>
+        </svg>
+      </div>
+
+      <!-- 2. BARRA DE CONFIANZA RÁPIDA (4 PILARES EN TARJETAS ORGÁNICAS) -->
+      <section class="bg-surface-ice py-section-sm">
+        <div class="max-w-7xl mx-auto px-page-margin sm:px-gutter-xl">
+          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-gutter-lg items-stretch">
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-surface rounded-xl p-gutter-lg shadow-organic flex flex-col gap-gutter-md h-full">
+              <div class="w-12 h-12 rounded-full bg-accent-container text-on-accent-container flex items-center justify-center shrink-0">
+                <span class="material-symbols-outlined" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">emergency</span>
+              </div>
+              <div class="flex flex-col gap-gutter-xs">
+                <h2 class="font-title text-title-lg text-on-surface" data-design-text-token="title-lg">Urgencias 24 Horas</h2>
+                <p class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">Nocturno, domingos y festivos con llamada previa para atención inmediata.</p>
+              </div>
+            </article>
+
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-surface rounded-xl p-gutter-lg shadow-organic flex flex-col gap-gutter-md h-full">
+              <div class="w-12 h-12 rounded-full bg-primary-container text-on-primary-container flex items-center justify-center shrink-0">
+                <span class="material-symbols-outlined" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">pets</span>
+              </div>
+              <div class="flex flex-col gap-gutter-xs">
+                <h2 class="font-title text-title-lg text-on-surface" data-design-text-token="title-lg">Todas las Especies</h2>
+                <p class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">Perros, gatos, especies exóticas y animales de granja en un solo lugar.</p>
+              </div>
+            </article>
+
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-surface rounded-xl p-gutter-lg shadow-organic flex flex-col gap-gutter-md h-full">
+              <div class="w-12 h-12 rounded-full bg-primary-container text-on-primary-container flex items-center justify-center shrink-0">
+                <span class="material-symbols-outlined" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">local_hospital</span>
+              </div>
+              <div class="flex flex-col gap-gutter-xs">
+                <h2 class="font-title text-title-lg text-on-surface" data-design-text-token="title-lg">Hospitalización 24/7</h2>
+                <p class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">Observación y acompañamiento médico permanente en su recuperación.</p>
+              </div>
+            </article>
+
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-surface rounded-xl p-gutter-lg shadow-organic flex flex-col gap-gutter-md h-full">
+              <div class="w-12 h-12 rounded-full bg-accent-container text-on-accent-container flex items-center justify-center shrink-0">
+                <span class="material-symbols-outlined" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">favorite</span>
+              </div>
+              <div class="flex flex-col gap-gutter-xs">
+                <h2 class="font-title text-title-lg text-on-surface" data-design-text-token="title-lg">Ética y Vocación</h2>
+                <p class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">Medicina transparente con precios al alcance de toda la comunidad.</p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- 3. SECCIÓN DE SERVICIOS COMPLETOS DE SANIMAL (8 TARJETAS ORGÁNICAS) -->
+      <section id="servicios" class="bg-surface-ice pb-section-lg pt-gutter-xl">
+        <div class="max-w-7xl mx-auto px-page-margin sm:px-gutter-xl">
+          <div class="max-w-2xl mx-auto text-center mb-section-sm flex flex-col gap-gutter-md items-center">
+            <h2 class="font-headline text-headline-lg-mobile lg:text-headline-lg text-on-surface text-balance" data-design-text-token="headline-lg">
+              Servicios Médicos y de Bienestar Integral
+            </h2>
+            <p class="font-body text-body-lg text-on-surface-variant text-pretty" data-design-text-token="body-lg">
+              Acompañamos cada etapa de la vida de tu compañero con respaldo científico, calidez humana y atención personalizada.
+            </p>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-gutter-lg items-stretch">
+            <!-- 1. Consulta General -->
+            <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="bg-surface rounded-xl p-gutter-lg shadow-organic flex flex-col justify-between gap-gutter-lg hover:-translate-y-1 transition-transform duration-surface-enter h-full">
+              <div class="flex flex-col gap-gutter-md">
+                <div class="w-14 h-14 rounded-lg bg-surface-ice text-primary flex items-center justify-center shrink-0">
+                  <span class="material-symbols-outlined text-headline-md" aria-hidden="true">stethoscope</span>
+                </div>
+                <h3 class="font-title text-title-lg text-on-surface" data-design-text-token="title-lg">Consulta General</h3>
+                <p class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">Atención médico veterinaria para mascotas convencionales, exóticas y animales de granja.</p>
+              </div>
+              <footer>
+                <a href="https://wa.me/573144939225?text=Hola%20Sanimal%2C%20quiero%20consultar%20por%20Consulta%20General." target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-gutter-xs w-full px-gutter-md py-gutter-sm rounded-full bg-surface-ice text-primary font-label text-label-lg hover:bg-primary hover:text-on-primary transition-colors duration-state-change">
+                  <span data-design-text-token="label-lg">Consultar por WhatsApp</span>
+                </a>
+              </footer>
+            </article>
+
+            <!-- 2. Cirugía Especializada -->
+            <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="bg-surface rounded-xl p-gutter-lg shadow-organic flex flex-col justify-between gap-gutter-lg hover:-translate-y-1 transition-transform duration-surface-enter h-full">
+              <div class="flex flex-col gap-gutter-md">
+                <div class="w-14 h-14 rounded-lg bg-surface-ice text-primary flex items-center justify-center shrink-0">
+                  <span class="material-symbols-outlined text-headline-md" aria-hidden="true">surgical</span>
+                </div>
+                <h3 class="font-title text-title-lg text-on-surface" data-design-text-token="title-lg">Cirugía Especializada</h3>
+                <p class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">Cirugía de tejidos, profilaxis dental, ortopedia y procedimientos quirúrgicos integrales.</p>
+              </div>
+              <footer>
+                <a href="https://wa.me/573144939225?text=Hola%20Sanimal%2C%20quiero%20consultar%20por%20Cirug%C3%ADa%20Especializada." target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-gutter-xs w-full px-gutter-md py-gutter-sm rounded-full bg-surface-ice text-primary font-label text-label-lg hover:bg-primary hover:text-on-primary transition-colors duration-state-change">
+                  <span data-design-text-token="label-lg">Consultar por WhatsApp</span>
+                </a>
+              </footer>
+            </article>
+
+            <!-- 3. Hospitalización 24 Horas -->
+            <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="bg-surface rounded-xl p-gutter-lg shadow-organic flex flex-col justify-between gap-gutter-lg hover:-translate-y-1 transition-transform duration-surface-enter h-full">
+              <div class="flex flex-col gap-gutter-md">
+                <div class="w-14 h-14 rounded-lg bg-surface-ice text-primary flex items-center justify-center shrink-0">
+                  <span class="material-symbols-outlined text-headline-md" aria-hidden="true">monitor_heart</span>
+                </div>
+                <h3 class="font-title text-title-lg text-on-surface" data-design-text-token="title-lg">Hospitalización 24 Horas</h3>
+                <p class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">Observación y acompañamiento permanente para una rápida y completa recuperación.</p>
+              </div>
+              <footer>
+                <a href="https://wa.me/573144939225?text=Hola%20Sanimal%2C%20quiero%20consultar%20por%20Hospitalizaci%C3%B3n%2024%20Horas." target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-gutter-xs w-full px-gutter-md py-gutter-sm rounded-full bg-surface-ice text-primary font-label text-label-lg hover:bg-primary hover:text-on-primary transition-colors duration-state-change">
+                  <span data-design-text-token="label-lg">Consultar por WhatsApp</span>
+                </a>
+              </footer>
+            </article>
+
+            <!-- 4. Planes Médicos Preventivos -->
+            <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="bg-surface rounded-xl p-gutter-lg shadow-organic flex flex-col justify-between gap-gutter-lg hover:-translate-y-1 transition-transform duration-surface-enter h-full">
+              <div class="flex flex-col gap-gutter-md">
+                <div class="w-14 h-14 rounded-lg bg-surface-ice text-primary flex items-center justify-center shrink-0">
+                  <span class="material-symbols-outlined text-headline-md" aria-hidden="true">vaccines</span>
+                </div>
+                <h3 class="font-title text-title-lg text-on-surface" data-design-text-token="title-lg">Planes Médicos Preventivos</h3>
+                <p class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">Planes sanitarios, vacunación, alimentación y cuidados generales.</p>
+              </div>
+              <footer>
+                <a href="https://wa.me/573144939225?text=Hola%20Sanimal%2C%20quiero%20consultar%20por%20Planes%20M%C3%A9dicos%20Preventivos." target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-gutter-xs w-full px-gutter-md py-gutter-sm rounded-full bg-surface-ice text-primary font-label text-label-lg hover:bg-primary hover:text-on-primary transition-colors duration-state-change">
+                  <span data-design-text-token="label-lg">Consultar por WhatsApp</span>
+                </a>
+              </footer>
+            </article>
+
+            <!-- 5. Urgencias 24 Horas -->
+            <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="bg-surface rounded-xl p-gutter-lg shadow-organic flex flex-col justify-between gap-gutter-lg hover:-translate-y-1 transition-transform duration-surface-enter h-full">
+              <div class="flex flex-col gap-gutter-md">
+                <div class="w-14 h-14 rounded-lg bg-accent-container text-on-accent-container flex items-center justify-center shrink-0">
+                  <span class="material-symbols-outlined text-headline-md" aria-hidden="true">medical_services</span>
+                </div>
+                <h3 class="font-title text-title-lg text-on-surface" data-design-text-token="title-lg">Urgencias 24 Horas</h3>
+                <p class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">Atención inmediata ante cualquier emergencia (horario nocturno, domingos y festivos con llamada previa).</p>
+              </div>
+              <footer>
+                <a href="https://wa.me/573144939225?text=URGENCIA%20Sanimal%2C%20necesito%20atenci%C3%B3n%20inmediata." target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-gutter-xs w-full px-gutter-md py-gutter-sm rounded-full bg-accent text-on-accent font-label text-label-lg hover:opacity-90 transition-opacity duration-state-change">
+                  <span data-design-text-token="label-lg">Consultar por WhatsApp</span>
+                </a>
+              </footer>
+            </article>
+
+            <!-- 6. Belleza de Mascotas & Pet Shop -->
+            <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="bg-surface rounded-xl p-gutter-lg shadow-organic flex flex-col justify-between gap-gutter-lg hover:-translate-y-1 transition-transform duration-surface-enter h-full">
+              <div class="flex flex-col gap-gutter-md">
+                <div class="w-14 h-14 rounded-lg bg-surface-ice text-primary flex items-center justify-center shrink-0">
+                  <span class="material-symbols-outlined text-headline-md" aria-hidden="true">content_cut</span>
+                </div>
+                <h3 class="font-title text-title-lg text-on-surface" data-design-text-token="title-lg">Belleza de Mascotas &amp; Pet Shop</h3>
+                <p class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">Baño y arreglo de perros y gatos al gusto de sus propietarios.</p>
+              </div>
+              <footer>
+                <a href="https://wa.me/573144939225?text=Hola%20Sanimal%2C%20quiero%20consultar%20por%20Belleza%20de%20Mascotas%20%26%20Pet%20Shop." target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-gutter-xs w-full px-gutter-md py-gutter-sm rounded-full bg-surface-ice text-primary font-label text-label-lg hover:bg-primary hover:text-on-primary transition-colors duration-state-change">
+                  <span data-design-text-token="label-lg">Consultar por WhatsApp</span>
+                </a>
+              </footer>
+            </article>
+
+            <!-- 7. Guardería Canina y Felina -->
+            <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="bg-surface rounded-xl p-gutter-lg shadow-organic flex flex-col justify-between gap-gutter-lg hover:-translate-y-1 transition-transform duration-surface-enter h-full">
+              <div class="flex flex-col gap-gutter-md">
+                <div class="w-14 h-14 rounded-lg bg-surface-ice text-primary flex items-center justify-center shrink-0">
+                  <span class="material-symbols-outlined text-headline-md" aria-hidden="true">home_health</span>
+                </div>
+                <h3 class="font-title text-title-lg text-on-surface" data-design-text-token="title-lg">Guardería Canina y Felina</h3>
+                <p class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">Estadía por días, semanas o meses con acompañamiento veterinario permanente.</p>
+              </div>
+              <footer>
+                <a href="https://wa.me/573144939225?text=Hola%20Sanimal%2C%20quiero%20consultar%20por%20Guarder%C3%ADa%20Canina%20y%20Felina." target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-gutter-xs w-full px-gutter-md py-gutter-sm rounded-full bg-surface-ice text-primary font-label text-label-lg hover:bg-primary hover:text-on-primary transition-colors duration-state-change">
+                  <span data-design-text-token="label-lg">Consultar por WhatsApp</span>
+                </a>
+              </footer>
+            </article>
+
+            <!-- 8. Adiestramiento y Paseador Canino -->
+            <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="bg-surface rounded-xl p-gutter-lg shadow-organic flex flex-col justify-between gap-gutter-lg hover:-translate-y-1 transition-transform duration-surface-enter h-full">
+              <div class="flex flex-col gap-gutter-md">
+                <div class="w-14 h-14 rounded-lg bg-surface-ice text-primary flex items-center justify-center shrink-0">
+                  <span class="material-symbols-outlined text-headline-md" aria-hidden="true">directions_walk</span>
+                </div>
+                <h3 class="font-title text-title-lg text-on-surface" data-design-text-token="title-lg">Adiestramiento y Paseador Canino</h3>
+                <p class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">Enseñanza de obediencia básica y servicio profesional de paseador.</p>
+              </div>
+              <footer>
+                <a href="https://wa.me/573144939225?text=Hola%20Sanimal%2C%20quiero%20consultar%20por%20Adiestramiento%20y%20Paseador%20Canino." target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-gutter-xs w-full px-gutter-md py-gutter-sm rounded-full bg-surface-ice text-primary font-label text-label-lg hover:bg-primary hover:text-on-primary transition-colors duration-state-change">
+                  <span data-design-text-token="label-lg">Consultar por WhatsApp</span>
+                </a>
+              </footer>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Separador orgánico hacia blanco -->
+      <div class="bg-surface-ice text-surface leading-none" aria-hidden="true">
+        <svg class="w-full h-10 sm:h-16 block" viewBox="0 0 1440 80" preserveAspectRatio="none">
+          <path fill="currentColor" d="M0,48 C360,0 720,84 1080,28 C1260,0 1380,36 1440,48 L1440,80 L0,80 Z"></path>
+        </svg>
+      </div>
+
+      <!-- 4. SECCIÓN "NUESTRA CLÍNICA" (HISTORIA Y CALIDEZ) -->
+      <section id="nuestra-clinica" class="bg-surface py-section-lg">
+        <div class="max-w-7xl mx-auto px-page-margin sm:px-gutter-xl">
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl lg:gap-section-sm items-center">
+            <!-- Fotografía asimétrica izquierda -->
+            <div class="lg:col-span-6 relative">
+              <div class="overflow-hidden organic-arch-shape shadow-organic-lg bg-surface-ice aspect-[4/3]">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrCNd9HsuyFI2RucoZ_rh7k0VdTNVDiVpSCVfhWixvlkB9xrzcbkKc7Wf9DBuF0xLD92_iPJqhWLZKNGZYeqH7ctXOE8gF6OpaQ9u3NkvZrylwSunY5dQH0oqs1yJeBnK6zpssU_bjqT7ZciHMdpIH3mHojZarKAXq-qGfw8Z__jrAY5HwpshkZ7V6yne_e0p9zyvVxUJYN9NPzBc0FJ7_yJhfDqXRnp2C5W0VxQTX6AC-4fvEY77Wj0aBI" alt="Equipo médico veterinario de Sanimal atendiendo con delicadeza a una mascota en un consultorio luminoso" class="w-full h-full object-cover" data-stitch-original-src="5f1f60423907c78c===../../images/clinic_team_care.jpg">
+              </div>
+            </div>
+
+            <!-- Texto humano derecha -->
+            <div class="lg:col-span-6 flex flex-col items-start gap-gutter-lg">
+              <span class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full bg-surface-ice text-primary font-label text-label-sm" data-design-text-token="label-sm">
+                Nuestra Clínica en Chía
+              </span>
+
+              <h2 class="font-headline text-headline-lg-mobile lg:text-headline-lg text-on-surface text-balance" data-design-text-token="headline-lg">
+                Medicina veterinaria con criterio científico, calidez humana y vocación real
+              </h2>
+
+              <p class="font-body text-body-lg text-on-surface-variant text-pretty" data-design-text-token="body-lg">
+                En el corazón de Chía (Calle 8 # 5-21, Barrio El Campín), en Clínica Veterinaria Sanimal creemos que cada paciente merece un trato digno, tranquilo y libre de estrés. Trabajamos bajo estrictos lineamientos éticos y científicos con tarifas accesibles para toda la comunidad.
+              </p>
+
+              <ul class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-md w-full">
+                <li class="flex items-start gap-gutter-sm bg-surface-ice rounded-lg p-gutter-md">
+                  <span class="material-symbols-outlined text-primary shrink-0" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">check_circle</span>
+                  <span class="font-body text-body-md text-on-surface" data-design-text-token="body-md">Lineamientos éticos y medicina basada en evidencia</span>
+                </li>
+                <li class="flex items-start gap-gutter-sm bg-surface-ice rounded-lg p-gutter-md">
+                  <span class="material-symbols-outlined text-primary shrink-0" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">check_circle</span>
+                  <span class="font-body text-body-md text-on-surface" data-design-text-token="body-md">Precios justos al alcance de las familias de Chía</span>
+                </li>
+                <li class="flex items-start gap-gutter-sm bg-surface-ice rounded-lg p-gutter-md">
+                  <span class="material-symbols-outlined text-primary shrink-0" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">check_circle</span>
+                  <span class="font-body text-body-md text-on-surface" data-design-text-token="body-md">Trato amoroso y consultorios libres de afán</span>
+                </li>
+                <li class="flex items-start gap-gutter-sm bg-surface-ice rounded-lg p-gutter-md">
+                  <span class="material-symbols-outlined text-primary shrink-0" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">check_circle</span>
+                  <span class="font-body text-body-md text-on-surface" data-design-text-token="body-md">Acompañamiento cercano en cada recuperación</span>
+                </li>
+              </ul>
+
+              <a href="#ubicacion" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-xl py-gutter-md rounded-full bg-primary text-on-primary font-label text-label-lg shadow-organic hover:bg-primary-soft hover:-translate-y-0.5 transition-all duration-state-change">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">location_on</span>
+                <span data-design-text-token="label-lg">Conocer Ubicación</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Separador orgánico hacia azul hielo -->
+      <div class="bg-surface text-surface-ice leading-none" aria-hidden="true">
+        <svg class="w-full h-10 sm:h-16 block" viewBox="0 0 1440 80" preserveAspectRatio="none">
+          <path fill="currentColor" d="M0,20 C400,76 880,0 1440,56 L1440,80 L0,80 Z"></path>
+        </svg>
+      </div>
+
+      <!-- 5. GALERÍA DE PACIENTES FELICES -->
+      <section id="galeria" class="bg-surface-ice py-section-lg">
+        <div class="max-w-7xl mx-auto px-page-margin sm:px-gutter-xl">
+          <div class="max-w-2xl mx-auto text-center mb-section-sm flex flex-col gap-gutter-md items-center">
+            <h2 class="font-headline text-headline-lg-mobile lg:text-headline-lg text-on-surface text-balance" data-design-text-token="headline-lg">
+              Nuestros Pacientes y Momentos Sanimal
+            </h2>
+            <p class="font-body text-body-lg text-on-surface-variant text-pretty" data-design-text-token="body-lg">
+              Historias reales de amor, recuperación y cuidado en nuestra clínica.
+            </p>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-gutter-lg">
+            <figure class="bg-surface rounded-xl p-gutter-sm shadow-organic flex flex-col gap-gutter-sm">
+              <div class="overflow-hidden rounded-lg aspect-[4/3]">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrAGcBp2iDbewVPvnGpN7wbm2Nl6lCueHaXCmohCeROvQKslj7pgxeOamibSqfq7N48XXSRJVcd9P9Aqeen0bDwrDPbkOW3dqSGdLmGwGUh53vhFoZm7UJU6lF7lUJXh25FpaktRiEDSW58wOc7S5cbm6qtkuJstYoFTHpVV-nXo0kvNg_JfPRpSTpQcg_L098LZP2BqE89Qcu2XMBrW5Wj7Qc99p2xAKUHDpsqhW9u4zyB-yblSVl5i_DfFWZk8" alt="Paciente canino recuperado feliz en Clínica Sanimal" class="w-full h-full object-cover" data-stitch-original-src="8673c9aec3944a7c===../../images/gallery_dog_recovery.jpg">
+              </div>
+              <figcaption class="px-gutter-sm pb-gutter-xs flex items-center justify-between">
+                <span class="font-title text-title-md text-on-surface" data-design-text-token="title-md">Recuperación Post-Quirúrgica</span>
+                <span class="font-label text-label-sm text-primary bg-surface-ice px-gutter-sm py-gutter-xs rounded-full" data-design-text-token="label-sm">Caninos</span>
+              </figcaption>
+            </figure>
+
+            <figure class="bg-surface rounded-xl p-gutter-sm shadow-organic flex flex-col gap-gutter-sm">
+              <div class="overflow-hidden rounded-lg aspect-[4/3]">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrC6rkYLUHbtgXcFV1PoYzkM2uf6LeLQSSWYfgxhA7wHAV7N703A7D9RhjHaev0tT21neoQOcLX_LBipun0hT6q51yEDMxwg_IlTFRtTDWD9led-C1pxuDHB3Lwyn5RuRrHqx2QFPw5GwXIAyGJfLTiXY8n3vVxhmXBSjvQHsEJaI-WJ72ekKhcKa0AMuV3mf-1bWabmRLnRgAc9BWT8qayy_Z2D-43uWoQBr883nP3xWpLVW11SGEhEU6w" alt="Gato tranquilo en consulta preventiva en Sanimal" class="w-full h-full object-cover" data-stitch-original-src="1847e14e2a5df95f===../../images/gallery_cat_care.jpg">
+              </div>
+              <figcaption class="px-gutter-sm pb-gutter-xs flex items-center justify-between">
+                <span class="font-title text-title-md text-on-surface" data-design-text-token="title-md">Consulta Felina Sin Estrés</span>
+                <span class="font-label text-label-sm text-primary bg-surface-ice px-gutter-sm py-gutter-xs rounded-full" data-design-text-token="label-sm">Felinos</span>
+              </figcaption>
+            </figure>
+
+            <figure class="bg-surface rounded-xl p-gutter-sm shadow-organic flex flex-col gap-gutter-sm">
+              <div class="overflow-hidden rounded-lg aspect-[4/3]">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrA0Gxj3Yeo3hgCJBCz5hKxq4eNoCrs567xNKm3LNOpwqiOReymfpuAzkVpwxJbkZc7ShCCGlHjUnRCAlb96afmzNzAt0OdZUn_EvMsd_UCxyf_PIi0AOnRS-3SYNguVt5StG-b9wvQr_i8x4emiOzE07w1m9pnRWP0Mf-KLXjKvOMLgOidHoh5IwpooxmLDNUYbX9Ywqp6L3c0JDb4GRYNrauAFw7boBH54vAJ7EVp0WYyqwbxM9noVbr4byL2SFw" alt="Conejo exótico atendido en Clínica Sanimal Chía" class="w-full h-full object-cover" data-stitch-original-src="bf46738fdd2de165===../../images/gallery_exotic_rabbit.jpg">
+              </div>
+              <figcaption class="px-gutter-sm pb-gutter-xs flex items-center justify-between">
+                <span class="font-title text-title-md text-on-surface" data-design-text-token="title-md">Atención de Exóticos</span>
+                <span class="font-label text-label-sm text-primary bg-surface-ice px-gutter-sm py-gutter-xs rounded-full" data-design-text-token="label-sm">Exóticos</span>
+              </figcaption>
+            </figure>
+
+            <figure class="bg-surface rounded-xl p-gutter-sm shadow-organic flex flex-col gap-gutter-sm">
+              <div class="overflow-hidden rounded-lg aspect-[4/3]">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrB1qbpm--TSrQVuthETTlHh6wzYTzdofcDmJc1JAPG8_y4LEpu8fcsQMbSVzTGOD051H238RETJv09nvMLvy-XO0woOIU20txOs0K8oN2t0qqT-O2ET_WRDXRjjbxvP1leaPBTN-1Nb1x6Pd5QUOUFaNBxEfHWg02umyFxYbY1YyNR1Zgyw5jjaUp0EDj7joqdbWdV2Lk2ujOrJILTVQuVuD2DDFYu3EbXp0Vb3tPzedN2dr2yQX_l-1rl6V23S" alt="Poodle feliz después de baño y peluquería en Sanimal" class="w-full h-full object-cover" data-stitch-original-src="8facef8c081242c3===../../images/gallery_grooming_dog.jpg">
+              </div>
+              <figcaption class="px-gutter-sm pb-gutter-xs flex items-center justify-between">
+                <span class="font-title text-title-md text-on-surface" data-design-text-token="title-md">Spa y Belleza Canina</span>
+                <span class="font-label text-label-sm text-primary bg-surface-ice px-gutter-sm py-gutter-xs rounded-full" data-design-text-token="label-sm">Estética</span>
+              </figcaption>
+            </figure>
+
+            <figure class="bg-surface rounded-xl p-gutter-sm shadow-organic flex flex-col gap-gutter-sm">
+              <div class="overflow-hidden rounded-lg aspect-[4/3]">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrCvXImyNqjiGjHV6Gbwj7rYFQfeBBYq1ORCiPXQ959T2hMb0OGEh5JTOu9g4WiIFCclzSlQYjuFOF1-1OL08T6tdvHF588RwOIBvJvlNR98YI8tNpRThPPAWzm59TdnDzRw65N5cqms6_nBz3zBxbiH14hGPOBaKs7mrneCyd_oXlFMY7-hVP1m8664wFC9q5_iR_G0TfoQp8B2kUHehChMSHCcw-QckdST9YdFdyyMuEnSDiV7mQMtYKeLJwmKAw" alt="Cachorro en su primer control de vacunación" class="w-full h-full object-cover" data-stitch-original-src="fdb501f7409e74c1===../../images/gallery_puppy_vaccine.jpg">
+              </div>
+              <figcaption class="px-gutter-sm pb-gutter-xs flex items-center justify-between">
+                <span class="font-title text-title-md text-on-surface" data-design-text-token="title-md">Primer Control Preventivo</span>
+                <span class="font-label text-label-sm text-primary bg-surface-ice px-gutter-sm py-gutter-xs rounded-full" data-design-text-token="label-sm">Vacunación</span>
+              </figcaption>
+            </figure>
+
+            <figure class="bg-surface rounded-xl p-gutter-sm shadow-organic flex flex-col gap-gutter-sm">
+              <div class="overflow-hidden rounded-lg aspect-[4/3]">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrA0hCe3qIVIcv3lw-fUPBhXrXvtsBin_GfNElBQNgaYiBtj2Jmg1IUlGnTUj36qxK5qRz_HFIybXX1sapUNKG73NSSkGd7nqDggL3p1V3IQo8uzEPoaJl1XVfllvVCM3O3kSzIqkWFjEg3mVEiyjYlmPbQQLy2Ha2OFZrW5WmN5T7PoNY12s9eVcWxOTXr8FstycEEdcKg3RaEnkNNw6US9XPUj6bFY6nzDGH07Bu-EGiNTV23tN7ofB5hXJ9omVts" alt="Atención veterinaria para animales de granja en la sabana de Chía" class="w-full h-full object-cover" data-stitch-original-src="fe78a4453e48d938===../../images/gallery_farm_companion.jpg">
+              </div>
+              <figcaption class="px-gutter-sm pb-gutter-xs flex items-center justify-between">
+                <span class="font-title text-title-md text-on-surface" data-design-text-token="title-md">Medicina de Granja</span>
+                <span class="font-label text-label-sm text-primary bg-surface-ice px-gutter-sm py-gutter-xs rounded-full" data-design-text-token="label-sm">Granja</span>
+              </figcaption>
+            </figure>
+          </div>
+        </div>
+      </section>
+
+      <!-- Separador orgánico hacia blanco -->
+      <div class="bg-surface-ice text-surface leading-none" aria-hidden="true">
+        <svg class="w-full h-10 sm:h-16 block" viewBox="0 0 1440 80" preserveAspectRatio="none">
+          <path fill="currentColor" d="M0,44 C360,88 920,4 1440,40 L1440,80 L0,80 Z"></path>
+        </svg>
+      </div>
+
+      <!-- 6. EMBUDO INTERACTIVO DE AGENDAMIENTO DE CITAS -->
+      <section id="agendar" class="bg-surface py-section-lg">
+        <div class="max-w-5xl mx-auto px-page-margin sm:px-gutter-xl">
+          <div class="bg-primary text-on-primary rounded-xl p-gutter-lg sm:p-section-sm shadow-organic-lg">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center">
+              <!-- Columna informativa -->
+              <div class="lg:col-span-5 flex flex-col gap-gutter-md">
+                <span class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full bg-primary-soft text-on-primary-soft font-label text-label-sm w-fit" data-design-text-token="label-sm">
+                  Agenda en 1 minuto
+                </span>
+                <h2 class="font-headline text-headline-lg-mobile lg:text-headline-lg text-on-primary text-balance" data-design-text-token="headline-lg">
+                  Agenda la cita de tu mascota sin esperas
+                </h2>
+                <p class="font-body text-body-md text-primary-container text-pretty" data-design-text-token="body-md">
+                  Completa los datos básicos y envía tu solicitud directamente a nuestro WhatsApp oficial (+57 314 4939225) para confirmar disponibilidad inmediata.
+                </p>
+                <div class="flex items-center gap-gutter-sm pt-gutter-sm">
+                  <span class="material-symbols-outlined text-accent" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">verified</span>
+                  <span class="font-body text-body-sm text-primary-container" data-design-text-token="body-sm">Para urgencias nocturnas, domingos o festivos, llámanos antes de venir.</span>
+                </div>
+              </div>
+
+              <!-- Formulario interactivo -->
+              <div class="lg:col-span-7 bg-surface text-on-surface rounded-xl p-gutter-lg sm:p-gutter-xl shadow-organic">
+                <form id="booking-form" class="flex flex-col gap-gutter-md">
+                  <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-md">
+                    <label data-component-id="input-field-text" data-component-type="input-field" data-component-variant="text" class="flex flex-col gap-gutter-xs">
+                      <span class="font-label text-label-lg text-on-surface" data-design-text-token="label-lg">Nombre del propietario</span>
+                      <input id="owner-name" name="ownerName" type="text" required placeholder="Ej. Laura Gómez" class="w-full rounded-lg bg-surface-ice border-0 px-gutter-md py-gutter-sm font-body text-body-md text-on-surface placeholder:text-on-surface-variant focus:ring-2 focus:ring-primary">
+                    </label>
+
+                    <label data-component-id="input-field-text" data-component-type="input-field" data-component-variant="text" class="flex flex-col gap-gutter-xs">
+                      <span class="font-label text-label-lg text-on-surface" data-design-text-token="label-lg">Nombre de la mascota</span>
+                      <input id="pet-name" name="petName" type="text" required placeholder="Ej. Bruno" class="w-full rounded-lg bg-surface-ice border-0 px-gutter-md py-gutter-sm font-body text-body-md text-on-surface placeholder:text-on-surface-variant focus:ring-2 focus:ring-primary">
+                    </label>
+                  </div>
+
+                  <!-- Selector visual de Tipo de paciente -->
+                  <div class="flex flex-col gap-gutter-xs">
+                    <span class="font-label text-label-lg text-on-surface" data-design-text-token="label-lg">Tipo de paciente</span>
+                    <input type="hidden" id="pet-type" name="petType" value="Perro">
+                    <div class="grid grid-cols-2 sm:grid-cols-4 gap-gutter-sm" role="radiogroup" aria-label="Tipo de paciente">
+                      <button type="button" data-pet-type="Perro" aria-checked="true" role="radio" class="pet-type-btn flex items-center justify-center gap-gutter-xs px-gutter-sm py-gutter-sm rounded-lg bg-primary text-on-primary font-label text-label-sm transition-colors duration-state-change cursor-pointer">
+                        <span class="material-symbols-outlined text-title-md" aria-hidden="true">pets</span>
+                        <span data-design-text-token="label-sm">Perro</span>
+                      </button>
+                      <button type="button" data-pet-type="Gato" aria-checked="false" role="radio" class="pet-type-btn flex items-center justify-center gap-gutter-xs px-gutter-sm py-gutter-sm rounded-lg bg-surface-ice text-on-surface font-label text-label-sm hover:bg-primary-container transition-colors duration-state-change cursor-pointer">
+                        <span class="material-symbols-outlined text-title-md" aria-hidden="true">cruelty_free</span>
+                        <span data-design-text-token="label-sm">Gato</span>
+                      </button>
+                      <button type="button" data-pet-type="Exótico" aria-checked="false" role="radio" class="pet-type-btn flex items-center justify-center gap-gutter-xs px-gutter-sm py-gutter-sm rounded-lg bg-surface-ice text-on-surface font-label text-label-sm hover:bg-primary-container transition-colors duration-state-change cursor-pointer">
+                        <span class="material-symbols-outlined text-title-md" aria-hidden="true">flutter_dash</span>
+                        <span data-design-text-token="label-sm">Exótico</span>
+                      </button>
+                      <button type="button" data-pet-type="Animal de granja" aria-checked="false" role="radio" class="pet-type-btn flex items-center justify-center gap-gutter-xs px-gutter-sm py-gutter-sm rounded-lg bg-surface-ice text-on-surface font-label text-label-sm hover:bg-primary-container transition-colors duration-state-change cursor-pointer">
+                        <span class="material-symbols-outlined text-title-md" aria-hidden="true">eco</span>
+                        <span data-design-text-token="label-sm">Granja</span>
+                      </button>
+                    </div>
+                  </div>
+
+                  <!-- Servicio deseado -->
+                  <label class="flex flex-col gap-gutter-xs">
+                    <span class="font-label text-label-lg text-on-surface" data-design-text-token="label-lg">Servicio deseado</span>
+                    <select id="service-select" name="service" class="w-full rounded-lg bg-surface-ice border-0 px-gutter-md py-gutter-sm font-body text-body-md text-on-surface focus:ring-2 focus:ring-primary">
+                      <option value="Consulta General">Consulta General</option>
+                      <option value="Cirugía Especializada">Cirugía Especializada</option>
+                      <option value="Hospitalización 24 Horas">Hospitalización 24 Horas</option>
+                      <option value="Planes Médicos Preventivos">Planes Médicos Preventivos</option>
+                      <option value="Urgencias 24 Horas">Urgencias 24 Horas</option>
+                      <option value="Belleza de Mascotas &amp; Pet Shop">Belleza de Mascotas &amp; Pet Shop</option>
+                      <option value="Guardería Canina y Felina">Guardería Canina y Felina</option>
+                      <option value="Adiestramiento y Paseador Canino">Adiestramiento y Paseador Canino</option>
+                    </select>
+                  </label>
+
+                  <!-- Fecha y horario preferido -->
+                  <label data-component-id="input-field-icon" data-component-type="input-field" data-component-variant="with-icon" class="flex flex-col gap-gutter-xs">
+                    <span class="font-label text-label-lg text-on-surface" data-design-text-token="label-lg">Fecha y horario preferido</span>
+                    <div class="relative flex items-center">
+                      <span aria-hidden="true" class="material-symbols-outlined absolute left-gutter-md text-primary pointer-events-none">schedule</span>
+                      <input id="preferred-time" name="preferredTime" type="text" required placeholder="Ej. Sábado 10:30 AM" class="w-full rounded-lg bg-surface-ice border-0 pl-12 pr-gutter-md py-gutter-sm font-body text-body-md text-on-surface placeholder:text-on-surface-variant focus:ring-2 focus:ring-primary">
+                    </div>
+                  </label>
+
+                  <button type="submit" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="mt-gutter-xs inline-flex items-center justify-center gap-gutter-xs sm:gap-gutter-sm w-full px-gutter-sm sm:px-gutter-xl py-gutter-md rounded-full bg-accent text-on-accent font-label text-label-lg shadow-organic hover:-translate-y-0.5 hover:shadow-organic-lg transition-all duration-state-change cursor-pointer">
+                    <span class="material-symbols-outlined text-title-md sm:text-title-lg" aria-hidden="true">send</span>
+                    <span data-design-text-token="label-lg">Confirmar Cita por WhatsApp</span>
+                  </button>
+
+                  <p id="booking-feedback" hidden class="rounded-lg bg-primary-container text-on-primary-container px-gutter-md py-gutter-sm font-body text-body-sm text-center" role="status"></p>
+                </form>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 7. TESTIMONIOS DE DUEÑOS EN CHÍA -->
+      <section class="bg-surface-ice py-section-lg">
+        <div class="max-w-7xl mx-auto px-page-margin sm:px-gutter-xl">
+          <div class="max-w-2xl mx-auto text-center mb-section-sm flex flex-col gap-gutter-md items-center">
+            <h2 class="font-headline text-headline-lg-mobile lg:text-headline-lg text-on-surface text-balance" data-design-text-token="headline-lg">
+              Lo que dicen las familias de Chía
+            </h2>
+            <p class="font-body text-body-lg text-on-surface-variant text-pretty" data-design-text-token="body-lg">
+              La confianza de quienes nos confían a sus mejores amigos cada día.
+            </p>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-gutter-lg items-stretch">
+            <article class="bg-surface rounded-xl p-gutter-xl shadow-organic flex flex-col justify-between gap-gutter-lg h-full">
+              <div class="flex flex-col gap-gutter-md">
+                <div class="flex items-center gap-gutter-xs text-accent" aria-label="5 de 5 estrellas">
+                  <span class="material-symbols-outlined" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
+                  <span class="material-symbols-outlined" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
+                  <span class="material-symbols-outlined" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
+                  <span class="material-symbols-outlined" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
+                  <span class="material-symbols-outlined" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
+                </div>
+                <p class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">
+                  “Llegamos de urgencia un domingo en la noche con nuestro labrador y nos atendieron con una calma y un amor increíbles. Siempre nos mantuvieron informados.”
+                </p>
+              </div>
+              <footer class="flex items-center gap-gutter-sm">
+                <div class="w-10 h-10 rounded-full bg-primary-container text-on-primary-container flex items-center justify-center font-title text-title-md shrink-0">C</div>
+                <div>
+                  <p class="font-title text-title-md text-on-surface" data-design-text-token="title-md">Carolina Méndez</p>
+                  <p class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">Barrio El Campín, Chía</p>
+                </div>
+              </footer>
+            </article>
+
+            <article class="bg-surface rounded-xl p-gutter-xl shadow-organic flex flex-col justify-between gap-gutter-lg h-full">
+              <div class="flex flex-col gap-gutter-md">
+                <div class="flex items-center gap-gutter-xs text-accent" aria-label="5 de 5 estrellas">
+                  <span class="material-symbols-outlined" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
+                  <span class="material-symbols-outlined" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
+                  <span class="material-symbols-outlined" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
+                  <span class="material-symbols-outlined" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
+                  <span class="material-symbols-outlined" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
+                </div>
+                <p class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">
+                  “Mi gata estuvo tres días en hospitalización y salió completamente recuperada. Se nota la vocación del equipo y los precios son muy justos.”
+                </p>
+              </div>
+              <footer class="flex items-center gap-gutter-sm">
+                <div class="w-10 h-10 rounded-full bg-primary-container text-on-primary-container flex items-center justify-center font-title text-title-md shrink-0">A</div>
+                <div>
+                  <p class="font-title text-title-md text-on-surface" data-design-text-token="title-md">Andrés Felipe Torres</p>
+                  <p class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">Vereda Bojacá, Chía</p>
+                </div>
+              </footer>
+            </article>
+
+            <article class="bg-surface rounded-xl p-gutter-xl shadow-organic flex flex-col justify-between gap-gutter-lg h-full">
+              <div class="flex flex-col gap-gutter-md">
+                <div class="flex items-center gap-gutter-xs text-accent" aria-label="5 de 5 estrellas">
+                  <span class="material-symbols-outlined" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
+                  <span class="material-symbols-outlined" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
+                  <span class="material-symbols-outlined" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
+                  <span class="material-symbols-outlined" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
+                  <span class="material-symbols-outlined" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
+                </div>
+                <p class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">
+                  “Llevamos a nuestros dos perros a peluquería y guardería cuando viajamos. Regresan felices, limpios y muy bien cuidados por veterinarios.”
+                </p>
+              </div>
+              <footer class="flex items-center gap-gutter-sm">
+                <div class="w-10 h-10 rounded-full bg-primary-container text-on-primary-container flex items-center justify-center font-title text-title-md shrink-0">M</div>
+                <div>
+                  <p class="font-title text-title-md text-on-surface" data-design-text-token="title-md">Marcela Patiño</p>
+                  <p class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">Centro de Chía</p>
+                </div>
+              </footer>
+            </article>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- 8. UBICACIÓN, HORARIOS Y FOOTER COMPLETO -->
+    <footer id="ubicacion" class="bg-on-surface text-surface pt-section-lg pb-gutter-xl">
+      <div class="max-w-7xl mx-auto px-page-margin sm:px-gutter-xl">
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-gutter-xl pb-section-sm">
+          <!-- Marca -->
+          <div class="lg:col-span-4 flex flex-col gap-gutter-md">
+            <div class="flex items-center gap-gutter-sm">
+              <div class="w-11 h-11 rounded-full bg-accent text-on-accent flex items-center justify-center shrink-0">
+                <span class="material-symbols-outlined" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">pets</span>
+              </div>
+              <div>
+                <p class="font-headline text-title-lg text-surface" data-design-text-token="title-lg">Clínica Veterinaria Sanimal</p>
+                <p class="font-body text-body-sm text-primary-container" data-design-text-token="body-sm">Chía, Cundinamarca, Colombia</p>
+              </div>
+            </div>
+            <p class="font-body text-body-md text-primary-container max-w-prose" data-design-text-token="body-md">
+              Cuidamos la vida y felicidad de quienes no tienen voz, con medicina veterinaria ética, profesional y cercana para todas las especies.
+            </p>
+          </div>
+
+          <!-- Ubicación y Horarios -->
+          <div class="lg:col-span-4 flex flex-col gap-gutter-md">
+            <h3 class="font-title text-title-lg text-surface" data-design-text-token="title-lg">Ubicación y Horarios</h3>
+            <div class="flex items-start gap-gutter-sm">
+              <span class="material-symbols-outlined text-accent shrink-0" aria-hidden="true">location_on</span>
+              <p class="font-body text-body-md text-primary-container" data-design-text-token="body-md">
+                Calle 8 # 5-21 (Barrio El Campín, cerca del Colegio Nacional Diversificado), Chía, Cundinamarca, Colombia.
+              </p>
+            </div>
+            <div class="flex items-start gap-gutter-sm">
+              <span class="material-symbols-outlined text-accent shrink-0" aria-hidden="true">schedule</span>
+              <div class="font-body text-body-md text-primary-container flex flex-col gap-gutter-xs">
+                <p data-design-text-token="body-md">Lunes a Sábado: 8:00 AM a 6:00 PM</p>
+                <p data-design-text-token="body-md">Solo Urgencias: Nocturno, Domingos y Festivos (con llamada previa).</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Contacto directo y Redes -->
+          <div class="lg:col-span-4 flex flex-col gap-gutter-md">
+            <h3 class="font-title text-title-lg text-surface" data-design-text-token="title-lg">Contacto Directo</h3>
+            <ul class="flex flex-col gap-gutter-sm">
+              <li>
+                <a href="https://wa.me/573144939225" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-gutter-sm font-body text-body-md text-primary-container hover:text-accent transition-colors duration-state-change">
+                  <span class="material-symbols-outlined text-accent" aria-hidden="true">chat</span>
+                  <span class="tabular-nums" data-design-text-token="body-md">WhatsApp: +57 314 4939225</span>
+                </a>
+              </li>
+              <li>
+                <a href="tel:6018630237" class="inline-flex items-center gap-gutter-sm font-body text-body-md text-primary-container hover:text-accent transition-colors duration-state-change">
+                  <span class="material-symbols-outlined text-accent" aria-hidden="true">call</span>
+                  <span class="tabular-nums" data-design-text-token="body-md">Teléfono fijo: (601) 863 0237</span>
+                </a>
+              </li>
+              <li>
+                <a href="mailto:clinicaveterinariasanimal@gmail.com" class="inline-flex items-center gap-gutter-sm font-body text-body-md text-primary-container hover:text-accent transition-colors duration-state-change break-all">
+                  <span class="material-symbols-outlined text-accent shrink-0" aria-hidden="true">mail</span>
+                  <span data-design-text-token="body-md">clinicaveterinariasanimal@gmail.com</span>
+                </a>
+              </li>
+            </ul>
+
+            <div class="flex flex-wrap items-center gap-gutter-sm pt-gutter-xs">
+              <a href="https://www.facebook.com" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full bg-primary text-on-primary font-label text-label-sm hover:bg-primary-soft transition-colors duration-state-change">
+                <span data-design-text-token="label-sm">Facebook: Clinica Sanimal</span>
+              </a>
+              <a href="https://www.instagram.com" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full bg-primary text-on-primary font-label text-label-sm hover:bg-primary-soft transition-colors duration-state-change">
+                <span data-design-text-token="label-sm">Instagram: Clinica Veterinaria Sanimal</span>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <div class="pt-gutter-lg flex flex-col sm:flex-row items-center justify-between gap-gutter-md text-primary-container">
+          <p class="font-body text-body-sm" data-design-text-token="body-sm">
+            © 2026 Clínica Veterinaria Sanimal. Todos los derechos reservados.
+          </p>
+          <p class="font-body text-body-sm" data-design-text-token="body-sm">
+            Chía, Cundinamarca, Colombia
+          </p>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Botón flotante persistente de WhatsApp -->
+    <a href="https://wa.me/573144939225?text=Hola%20Cl%C3%ADnica%20Veterinaria%20Sanimal%2C%20quisiera%20agendar%20o%20consultar%20un%20servicio." target="_blank" rel="noopener noreferrer" aria-label="Chatear por WhatsApp con Clínica Veterinaria Sanimal" class="fixed bottom-gutter-lg right-gutter-lg z-50 inline-flex items-center gap-gutter-sm px-gutter-lg py-gutter-md rounded-full bg-primary text-on-primary shadow-organic-lg hover:bg-primary-soft hover:-translate-y-1 transition-all duration-state-change">
+      <svg class="w-6 h-6 fill-current shrink-0 text-accent" viewBox="0 0 24 24" aria-hidden="true">
+        <path d="M12.031 2c-5.516 0-9.969 4.453-9.969 9.969 0 1.766.469 3.484 1.344 5l-1.406 5.156 5.281-1.375c1.469.797 3.109 1.219 4.75 1.219 5.516 0 9.969-4.453 9.969-9.969S17.547 2 12.031 2zm5.813 14.125c-.25.703-1.438 1.344-2 1.422-.516.078-1.188.109-1.922-.125-.453-.141-1.031-.344-1.766-.656-3.094-1.328-5.109-4.453-5.266-4.656-.156-.203-1.266-1.688-1.266-3.219 0-1.531.797-2.281 1.078-2.594.281-.313.625-.391.828-.391.203 0 .422.016.609.016.188 0 .453-.078.703.531.266.641.891 2.188.969 2.344.078.156.125.344.016.547-.094.203-.156.344-.313.516-.156.188-.328.406-.469.547-.156.156-.328.328-.141.641.188.313.844 1.391 1.813 2.25 1.25 1.109 2.297 1.453 2.609 1.609.313.156.5.125.688-.078.188-.219.797-.938 1.016-1.266.219-.313.438-.266.734-.156.297.109 1.906.906 2.234 1.063.328.156.547.234.625.375.078.141.078.813-.172 1.516z"></path>
+      </svg>
+      <span class="hidden sm:inline font-label text-label-lg" data-design-text-token="label-lg">WhatsApp</span>
+    </a>
+  </div>
+
+  <script>
+    (function () {
+      // Menú móvil
+      var menuBtn = document.getElementById('mobile-menu-btn');
+      var mobileMenu = document.getElementById('mobile-menu');
+      if (menuBtn && mobileMenu) {
+        menuBtn.addEventListener('click', function () {
+          var isHidden = mobileMenu.hasAttribute('hidden');
+          if (isHidden) {
+            mobileMenu.removeAttribute('hidden');
+            menuBtn.setAttribute('aria-expanded', 'true');
+          } else {
+            mobileMenu.setAttribute('hidden', '');
+            menuBtn.setAttribute('aria-expanded', 'false');
+          }
+        });
+        var links = mobileMenu.querySelectorAll('.mobile-nav-link');
+        links.forEach(function (link) {
+          link.addEventListener('click', function () {
+            mobileMenu.setAttribute('hidden', '');
+            menuBtn.setAttribute('aria-expanded', 'false');
+          });
+        });
+      }
+
+      // Selector de tipo de paciente
+      var petTypeInput = document.getElementById('pet-type');
+      var petTypeButtons = document.querySelectorAll('.pet-type-btn');
+      petTypeButtons.forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          var selected = btn.getAttribute('data-pet-type');
+          if (petTypeInput) petTypeInput.value = selected;
+          petTypeButtons.forEach(function (other) {
+            var isTarget = other === btn;
+            other.setAttribute('aria-checked', isTarget ? 'true' : 'false');
+            if (isTarget) {
+              other.classList.remove('bg-surface-ice', 'text-on-surface');
+              other.classList.add('bg-primary', 'text-on-primary');
+            } else {
+              other.classList.remove('bg-primary', 'text-on-primary');
+              other.classList.add('bg-surface-ice', 'text-on-surface');
+            }
+          });
+        });
+      });
+
+      // Envío de formulario hacia WhatsApp
+      var bookingForm = document.getElementById('booking-form');
+      var feedback = document.getElementById('booking-feedback');
+      if (bookingForm) {
+        bookingForm.addEventListener('submit', function (e) {
+          e.preventDefault();
+          var owner = document.getElementById('owner-name').value.trim();
+          var pet = document.getElementById('pet-name').value.trim();
+          var petType = document.getElementById('pet-type').value;
+          var service = document.getElementById('service-select').value;
+          var preferredTime = document.getElementById('preferred-time').value.trim();
+
+          var message =
+            'Hola Clínica Veterinaria Sanimal, me gustaría agendar una cita:\n' +
+            '• Propietario: ' + owner + '\n' +
+            '• Mascota: ' + pet + ' (' + petType + ')\n' +
+            '• Servicio: ' + service + '\n' +
+            '• Fecha y horario preferido: ' + preferredTime;
+
+          var whatsappUrl = 'https://wa.me/573144939225?text=' + encodeURIComponent(message);
+          if (feedback) {
+            feedback.textContent = '¡Listo, ' + owner + '! Abriendo WhatsApp para confirmar la cita de ' + pet + '.';
+            feedback.removeAttribute('hidden');
+          }
+          window.open(whatsappUrl, '_blank', 'noopener,noreferrer');
+        });
+      }
+    })();
+  </script>
+
+
+</body></html>

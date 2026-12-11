@@ -1,0 +1,6 @@
+{
+  "name": "Clínica Veterinaria Sanimal",
+  "description": "Medicina veterinaria ética y profesional para mascotas convencionales, exóticas y animales de granja en Chía, Cundinamarca. Urgencias 24 horas.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
