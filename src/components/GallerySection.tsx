@@ -67,7 +67,7 @@ export function GallerySection() {
           <div
             role="tablist"
             aria-label="Filtrar galería por categoría"
-            className="flex flex-wrap items-center justify-center gap-gutter-xs pt-gutter-xs"
+            className="flex flex-wrap items-center justify-center gap-2 pt-gutter-xs w-full"
           >
             {FILTER_CATEGORIES.map((category) => {
               const isSelected = activeCategory === category;
@@ -78,7 +78,7 @@ export function GallerySection() {
                   role="tab"
                   aria-selected={isSelected}
                   onClick={() => handleCategoryChange(category)}
-                  className={`px-gutter-md py-gutter-sm rounded-full font-label text-label-sm transition-colors duration-state-change whitespace-nowrap shrink-0 cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary ${
+                  className={`min-h-[44px] px-4 py-2 rounded-full font-label text-label-sm transition-colors duration-state-change whitespace-nowrap shrink-0 cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary ${
                     isSelected
                       ? 'bg-primary text-on-primary shadow-sm'
                       : 'bg-surface text-on-surface-variant hover:text-primary hover:bg-primary-container/50'
@@ -125,7 +125,7 @@ export function GallerySection() {
             <button
               type="button"
               onClick={() => setShowAll((prev) => !prev)}
-              className="inline-flex items-center justify-center gap-gutter-sm px-gutter-xl py-gutter-md rounded-full bg-surface text-primary font-label text-label-lg shadow-organic hover:bg-primary hover:text-on-primary transition-colors duration-state-change whitespace-nowrap cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary"
+              className="w-full sm:w-auto min-h-[48px] inline-flex items-center justify-center gap-gutter-sm px-gutter-xl py-3 rounded-full bg-surface text-primary font-label text-label-lg shadow-organic hover:bg-primary hover:text-on-primary transition-colors duration-state-change whitespace-nowrap cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary"
             >
               <span>
                 {showAll
@@ -145,14 +145,14 @@ export function GallerySection() {
           role="dialog"
           aria-modal="true"
           aria-labelledby="lightbox-title"
-          className="fixed inset-0 z-50 bg-on-surface/80 backdrop-blur-xs flex items-center justify-center p-gutter-md sm:p-gutter-xl"
+          className="fixed inset-0 z-50 bg-on-surface/80 backdrop-blur-xs flex items-center justify-center p-3 sm:p-gutter-xl"
           onClick={() => setSelectedIndex(null)}
         >
           <div
-            className="bg-surface rounded-xl shadow-organic-lg max-w-3xl w-full overflow-hidden flex flex-col"
+            className="bg-surface rounded-xl shadow-organic-lg max-w-3xl w-full max-h-[92vh] overflow-y-auto flex flex-col"
             onClick={(e) => e.stopPropagation()}
           >
-            <div className="relative aspect-[4/3] max-h-[65vh] bg-surface-container flex items-center justify-center">
+            <div className="relative aspect-[4/3] max-h-[55vh] sm:max-h-[65vh] bg-surface-container flex items-center justify-center shrink-0">
               <ResilientImage
                 src={activeItem.imageUrl}
                 alt={activeItem.alt}
@@ -164,7 +164,7 @@ export function GallerySection() {
                 type="button"
                 onClick={() => setSelectedIndex(null)}
                 aria-label="Cerrar galería"
-                className="absolute top-gutter-md right-gutter-md w-10 h-10 rounded-full bg-surface text-on-surface shadow-organic flex items-center justify-center hover:bg-surface-ice transition-colors cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary"
+                className="absolute top-3 right-3 sm:top-gutter-md sm:right-gutter-md w-11 h-11 rounded-full bg-surface text-on-surface shadow-organic flex items-center justify-center hover:bg-surface-ice transition-colors cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary"
               >
                 <span className="material-symbols-outlined" aria-hidden="true">
                   close
@@ -172,7 +172,7 @@ export function GallerySection() {
               </button>
             </div>
 
-            <div className="p-gutter-lg flex flex-col sm:flex-row sm:items-center justify-between gap-gutter-md">
+            <div className="p-gutter-md sm:p-gutter-lg flex flex-col sm:flex-row sm:items-center justify-between gap-gutter-md">
               <div className="flex flex-col gap-gutter-xs">
                 <div className="flex items-center gap-gutter-sm">
                   <span className="font-label text-label-sm text-primary bg-surface-ice px-gutter-sm py-gutter-xs rounded-full">
@@ -182,13 +182,15 @@ export function GallerySection() {
                     {selectedIndex + 1} / {filteredItems.length}
                   </span>
                 </div>
-                <h3 id="lightbox-title" className="font-headline text-headline-md text-on-surface">
+                <h3 id="lightbox-title" className="font-headline text-title-lg sm:text-headline-md text-on-surface">
                   {activeItem.title}
                 </h3>
-                <p className="font-body text-body-md text-on-surface-variant">{activeItem.story}</p>
+                <p className="font-body text-body-sm sm:text-body-md text-on-surface-variant">
+                  {activeItem.story}
+                </p>
               </div>
 
-              <div className="flex items-center gap-gutter-sm shrink-0">
+              <div className="flex items-center gap-2 sm:gap-gutter-sm shrink-0 w-full sm:w-auto">
                 <button
                   type="button"
                   onClick={() =>
@@ -197,11 +199,12 @@ export function GallerySection() {
                     )
                   }
                   aria-label="Foto anterior"
-                  className="w-11 h-11 rounded-full bg-surface-ice text-primary hover:bg-primary hover:text-on-primary transition-colors flex items-center justify-center cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary"
+                  className="flex-1 sm:flex-initial min-h-[44px] sm:w-11 sm:h-11 px-3 sm:px-0 rounded-full bg-surface-ice text-primary hover:bg-primary hover:text-on-primary transition-colors flex items-center justify-center gap-1 font-label text-label-sm cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary"
                 >
                   <span className="material-symbols-outlined" aria-hidden="true">
                     chevron_left
                   </span>
+                  <span className="sm:hidden">Anterior</span>
                 </button>
                 <button
                   type="button"
@@ -209,8 +212,9 @@ export function GallerySection() {
                     setSelectedIndex((selectedIndex + 1) % filteredItems.length)
                   }
                   aria-label="Siguiente foto"
-                  className="w-11 h-11 rounded-full bg-surface-ice text-primary hover:bg-primary hover:text-on-primary transition-colors flex items-center justify-center cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary"
+                  className="flex-1 sm:flex-initial min-h-[44px] sm:w-11 sm:h-11 px-3 sm:px-0 rounded-full bg-surface-ice text-primary hover:bg-primary hover:text-on-primary transition-colors flex items-center justify-center gap-1 font-label text-label-sm cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary"
                 >
+                  <span className="sm:hidden">Siguiente</span>
                   <span className="material-symbols-outlined" aria-hidden="true">
                     chevron_right
                   </span>

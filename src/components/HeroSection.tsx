@@ -32,12 +32,12 @@ export function HeroSection() {
               Medicina veterinaria ética y profesional para mascotas convencionales, exóticas y animales de granja en Chía.
             </p>
 
-            <div className="flex flex-wrap items-center gap-gutter-md pt-gutter-xs">
+            <div className="flex flex-col sm:flex-row sm:flex-wrap items-stretch sm:items-center gap-gutter-sm sm:gap-gutter-md pt-gutter-xs w-full sm:w-auto">
               <a
                 href="#agendar"
-                className="inline-flex items-center justify-center gap-gutter-sm px-gutter-xl py-gutter-md rounded-full bg-accent text-on-accent font-label text-label-lg shadow-organic hover:-translate-y-0.5 hover:shadow-organic-lg transition-all duration-state-change whitespace-nowrap focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2"
+                className="w-full sm:w-auto min-h-[48px] inline-flex items-center justify-center gap-gutter-sm px-gutter-lg sm:px-gutter-xl py-3.5 rounded-full bg-accent text-on-accent font-label text-label-lg shadow-organic hover:-translate-y-0.5 hover:shadow-organic-lg transition-all duration-state-change whitespace-nowrap focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2"
               >
-                <span className="material-symbols-outlined text-title-lg" aria-hidden="true">
+                <span className="material-symbols-outlined text-title-lg shrink-0" aria-hidden="true">
                   calendar_month
                 </span>
                 <span>Agendar Cita Ahora</span>
@@ -47,7 +47,7 @@ export function HeroSection() {
                 href={heroWhatsAppUrl}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-flex items-center justify-center gap-gutter-sm px-gutter-xl py-gutter-md rounded-full bg-primary text-on-primary font-label text-label-lg shadow-organic hover:bg-primary-soft hover:-translate-y-0.5 transition-all duration-state-change whitespace-nowrap focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2"
+                className="w-full sm:w-auto min-h-[48px] inline-flex items-center justify-center gap-gutter-sm px-gutter-lg sm:px-gutter-xl py-3.5 rounded-full bg-primary text-on-primary font-label text-label-lg shadow-organic hover:bg-primary-soft hover:-translate-y-0.5 transition-all duration-state-change whitespace-nowrap focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2"
               >
                 <WhatsAppIcon />
                 <span>Hablar por WhatsApp</span>

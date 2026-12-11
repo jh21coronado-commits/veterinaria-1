@@ -6,7 +6,7 @@ export function Footer() {
   );
 
   return (
-    <footer id="ubicacion" className="bg-on-surface text-surface pt-section-lg pb-gutter-xl">
+    <footer className="bg-on-surface text-surface pt-section-lg pb-24 sm:pb-gutter-xl">
       <div className="max-w-7xl mx-auto px-page-margin sm:px-gutter-xl">
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-gutter-xl pb-section-sm">
           {/* Marca */}
@@ -101,12 +101,12 @@ export function Footer() {
               </li>
             </ul>
 
-            <div className="flex flex-wrap items-center gap-gutter-sm pt-gutter-xs">
+            <div className="flex flex-col sm:flex-row sm:flex-wrap items-stretch sm:items-center gap-2 pt-gutter-xs">
               <a
                 href={CLINIC_CONTACT.facebookUrl}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full bg-primary text-on-primary font-label text-label-sm hover:bg-primary-soft transition-colors duration-state-change"
+                className="min-h-[44px] inline-flex items-center justify-center gap-gutter-xs px-gutter-md py-2 rounded-full bg-primary text-on-primary font-label text-label-sm hover:bg-primary-soft transition-colors duration-state-change"
               >
                 <span>Facebook: Clinica Sanimal</span>
               </a>
@@ -114,7 +114,7 @@ export function Footer() {
                 href={CLINIC_CONTACT.instagramUrl}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full bg-primary text-on-primary font-label text-label-sm hover:bg-primary-soft transition-colors duration-state-change"
+                className="min-h-[44px] inline-flex items-center justify-center gap-gutter-xs px-gutter-md py-2 rounded-full bg-primary text-on-primary font-label text-label-sm hover:bg-primary-soft transition-colors duration-state-change"
               >
                 <span>Instagram: Clinica Veterinaria Sanimal</span>
               </a>

@@ -188,7 +188,7 @@ export function BookingSection({ selectedService, onServiceChange }: BookingSect
                 <div className="flex flex-col gap-gutter-xs">
                   <span className="font-label text-label-lg text-on-surface">Tipo de paciente</span>
                   <div
-                    className="grid grid-cols-2 sm:grid-cols-4 gap-gutter-sm"
+                    className="grid grid-cols-2 sm:grid-cols-4 gap-2 sm:gap-gutter-sm"
                     role="radiogroup"
                     aria-label="Tipo de paciente"
                   >
@@ -201,13 +201,13 @@ export function BookingSection({ selectedService, onServiceChange }: BookingSect
                           role="radio"
                           aria-checked={isSelected}
                           onClick={() => setPetType(option.value)}
-                          className={`flex items-center justify-center gap-gutter-xs px-gutter-sm py-gutter-sm rounded-lg font-label text-label-sm transition-colors duration-state-change cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary ${
+                          className={`min-h-[44px] flex items-center justify-center gap-1.5 px-3 py-2.5 rounded-lg font-label text-label-sm transition-colors duration-state-change cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary ${
                             isSelected
                               ? 'bg-primary text-on-primary'
                               : 'bg-surface-ice text-on-surface hover:bg-primary-container'
                           }`}
                         >
-                          <span className="material-symbols-outlined text-title-md" aria-hidden="true">
+                          <span className="material-symbols-outlined text-title-md shrink-0" aria-hidden="true">
                             {option.icon}
                           </span>
                           <span>{option.label}</span>
@@ -224,7 +224,7 @@ export function BookingSection({ selectedService, onServiceChange }: BookingSect
                     name="service"
                     value={selectedService}
                     onChange={(e) => onServiceChange(e.target.value)}
-                    className="w-full rounded-lg bg-surface-ice border-0 px-gutter-md py-gutter-sm font-body text-body-md text-on-surface focus:outline-none focus:ring-2 focus:ring-primary"
+                    className="w-full min-h-[46px] rounded-lg bg-surface-ice border-0 px-gutter-md py-gutter-sm font-body text-body-md text-on-surface focus:outline-none focus:ring-2 focus:ring-primary"
                   >
                     {CLINIC_SERVICES.map((svc) => (
                       <option key={svc.id} value={svc.title}>
@@ -254,18 +254,18 @@ export function BookingSection({ selectedService, onServiceChange }: BookingSect
                         value={preferredTime}
                         onChange={(e) => setPreferredTime(e.target.value)}
                         placeholder="Ej. Sábado 10:30 AM"
-                        className="w-full rounded-lg bg-surface-ice border-0 pl-12 pr-gutter-md py-gutter-sm font-body text-body-md text-on-surface placeholder:text-on-surface-variant focus:outline-none focus:ring-2 focus:ring-primary"
+                        className="w-full min-h-[46px] rounded-lg bg-surface-ice border-0 pl-12 pr-gutter-md py-gutter-sm font-body text-body-md text-on-surface placeholder:text-on-surface-variant focus:outline-none focus:ring-2 focus:ring-primary"
                       />
                     </div>
                   </label>
 
-                  <div className="flex flex-wrap items-center gap-gutter-xs pt-gutter-xs">
+                  <div className="flex flex-wrap items-center gap-2 pt-1">
                     {QUICK_TIME_SUGGESTIONS.map((suggestion) => (
                       <button
                         key={suggestion}
                         type="button"
                         onClick={() => setPreferredTime(suggestion)}
-                        className="px-gutter-sm py-gutter-xs rounded-lg bg-surface-ice text-on-surface-variant hover:bg-primary-container hover:text-on-primary-container font-label text-label-sm transition-colors cursor-pointer"
+                        className="min-h-[40px] px-3.5 py-2 rounded-lg bg-surface-ice text-on-surface-variant hover:bg-primary-container hover:text-on-primary-container font-label text-label-sm transition-colors cursor-pointer"
                       >
                         {suggestion}
                       </button>
@@ -284,10 +284,10 @@ export function BookingSection({ selectedService, onServiceChange }: BookingSect
 
                 <button
                   type="submit"
-                  className="mt-gutter-xs inline-flex items-center justify-center gap-gutter-xs sm:gap-gutter-sm w-full px-gutter-sm sm:px-gutter-xl py-gutter-md rounded-full bg-accent text-on-accent font-label text-label-lg shadow-organic hover:-translate-y-0.5 hover:shadow-organic-lg transition-all duration-state-change cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2"
+                  className="mt-gutter-xs min-h-[50px] inline-flex items-center justify-center gap-2 w-full px-4 sm:px-gutter-xl py-3.5 rounded-full bg-accent text-on-accent font-label text-label-lg shadow-organic hover:-translate-y-0.5 hover:shadow-organic-lg transition-all duration-state-change text-center cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2"
                 >
                   <span
-                    className="material-symbols-outlined text-title-md sm:text-title-lg"
+                    className="material-symbols-outlined text-title-md sm:text-title-lg shrink-0"
                     aria-hidden="true"
                   >
                     send
@@ -310,7 +310,7 @@ export function BookingSection({ selectedService, onServiceChange }: BookingSect
                         type="button"
                         onClick={handleClearSubmission}
                         aria-label="Limpiar confirmación"
-                        className="text-on-primary-container/70 hover:text-on-primary-container shrink-0 cursor-pointer"
+                        className="w-9 h-9 rounded-full flex items-center justify-center text-on-primary-container/70 hover:text-on-primary-container shrink-0 cursor-pointer"
                       >
                         <span className="material-symbols-outlined text-title-md" aria-hidden="true">
                           close
@@ -318,12 +318,12 @@ export function BookingSection({ selectedService, onServiceChange }: BookingSect
                       </button>
                     </div>
 
-                    <div className="flex flex-wrap items-center gap-gutter-sm">
+                    <div className="flex flex-col sm:flex-row sm:flex-wrap items-stretch sm:items-center gap-2">
                       <a
                         href={submission.whatsappUrl}
                         target="_blank"
                         rel="noopener noreferrer"
-                        className="inline-flex items-center justify-center gap-gutter-xs px-gutter-md py-gutter-sm rounded-full bg-primary text-on-primary font-label text-label-sm hover:bg-primary-soft transition-colors whitespace-nowrap"
+                        className="w-full sm:w-auto min-h-[44px] inline-flex items-center justify-center gap-2 px-gutter-md py-2.5 rounded-full bg-primary text-on-primary font-label text-label-sm hover:bg-primary-soft transition-colors whitespace-nowrap"
                       >
                         <WhatsAppIcon className="w-4 h-4 fill-current shrink-0" />
                         <span>Enviar por WhatsApp ahora</span>
@@ -332,9 +332,9 @@ export function BookingSection({ selectedService, onServiceChange }: BookingSect
                       <button
                         type="button"
                         onClick={handleCopyMessage}
-                        className="inline-flex items-center justify-center gap-gutter-xs px-gutter-md py-gutter-sm rounded-full bg-surface text-primary font-label text-label-sm hover:bg-surface-ice transition-colors cursor-pointer whitespace-nowrap"
+                        className="w-full sm:w-auto min-h-[44px] inline-flex items-center justify-center gap-2 px-gutter-md py-2.5 rounded-full bg-surface text-primary font-label text-label-sm hover:bg-surface-ice transition-colors cursor-pointer whitespace-nowrap"
                       >
-                        <span className="material-symbols-outlined text-title-md" aria-hidden="true">
+                        <span className="material-symbols-outlined text-title-md shrink-0" aria-hidden="true">
                           {copied ? 'check' : 'content_copy'}
                         </span>
                         <span>{copied ? 'Mensaje copiado' : 'Copiar mensaje'}</span>

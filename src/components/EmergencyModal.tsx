@@ -32,7 +32,7 @@ export function EmergencyModal({ isOpen, onClose }: EmergencyModalProps) {
       onClick={onClose}
     >
       <div
-        className="bg-surface rounded-xl shadow-organic-lg max-w-lg w-full p-gutter-lg sm:p-gutter-xl flex flex-col gap-gutter-lg"
+        className="bg-surface rounded-xl shadow-organic-lg max-w-lg w-full max-h-[90vh] overflow-y-auto p-gutter-lg sm:p-gutter-xl flex flex-col gap-gutter-lg"
         onClick={(e) => e.stopPropagation()}
       >
         <div className="flex items-start justify-between gap-gutter-md">
@@ -47,7 +47,7 @@ export function EmergencyModal({ isOpen, onClose }: EmergencyModalProps) {
               </span>
             </div>
             <div>
-              <h2 id="emergency-modal-title" className="font-headline text-headline-md text-on-surface">
+              <h2 id="emergency-modal-title" className="font-headline text-title-lg sm:text-headline-md text-on-surface">
                 Urgencias 24 Horas
               </h2>
               <p className="font-body text-body-sm text-on-surface-variant">
@@ -60,7 +60,7 @@ export function EmergencyModal({ isOpen, onClose }: EmergencyModalProps) {
             type="button"
             onClick={onClose}
             aria-label="Cerrar ventana de urgencias"
-            className="w-10 h-10 rounded-full bg-surface-ice text-on-surface-variant hover:text-on-surface flex items-center justify-center cursor-pointer"
+            className="w-11 h-11 rounded-full bg-surface-ice text-on-surface-variant hover:text-on-surface flex items-center justify-center shrink-0 cursor-pointer"
           >
             <span className="material-symbols-outlined" aria-hidden="true">
               close
@@ -85,9 +85,9 @@ export function EmergencyModal({ isOpen, onClose }: EmergencyModalProps) {
         <div className="flex flex-col sm:flex-row gap-gutter-sm">
           <a
             href={`tel:+${CLINIC_CONTACT.whatsappNumber}`}
-            className="flex-1 inline-flex items-center justify-center gap-gutter-xs px-gutter-lg py-gutter-md rounded-full bg-accent text-on-accent font-label text-label-lg shadow-organic hover:opacity-95 transition-opacity whitespace-nowrap"
+            className="w-full flex-1 min-h-[48px] inline-flex items-center justify-center gap-gutter-xs px-gutter-lg py-3 rounded-full bg-accent text-on-accent font-label text-label-lg shadow-organic hover:opacity-95 transition-opacity whitespace-nowrap"
           >
-            <span className="material-symbols-outlined text-title-md" aria-hidden="true">
+            <span className="material-symbols-outlined text-title-md shrink-0" aria-hidden="true">
               call
             </span>
             <span>Llamar ahora</span>
@@ -97,7 +97,7 @@ export function EmergencyModal({ isOpen, onClose }: EmergencyModalProps) {
             href={urgentWhatsAppUrl}
             target="_blank"
             rel="noopener noreferrer"
-            className="flex-1 inline-flex items-center justify-center gap-gutter-xs px-gutter-lg py-gutter-md rounded-full bg-primary text-on-primary font-label text-label-lg hover:bg-primary-soft transition-colors whitespace-nowrap"
+            className="w-full flex-1 min-h-[48px] inline-flex items-center justify-center gap-gutter-xs px-gutter-lg py-3 rounded-full bg-primary text-on-primary font-label text-label-lg hover:bg-primary-soft transition-colors whitespace-nowrap"
           >
             <WhatsAppIcon />
             <span>WhatsApp Urgencias</span>

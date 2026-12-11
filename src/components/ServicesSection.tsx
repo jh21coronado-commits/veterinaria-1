@@ -39,12 +39,12 @@ export function ServicesSection({ onSelectServiceForBooking }: ServicesSectionPr
                 <p className="font-body text-body-md text-on-surface-variant">{service.description}</p>
               </div>
 
-              <footer className="flex flex-col gap-gutter-sm">
+              <footer className="flex flex-col gap-gutter-xs">
                 <a
                   href={buildWhatsAppUrl(service.whatsappText)}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className={`inline-flex items-center justify-center gap-gutter-xs w-full px-gutter-md py-gutter-sm rounded-full font-label text-label-lg transition-all duration-state-change whitespace-nowrap focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary ${
+                  className={`inline-flex items-center justify-center gap-gutter-xs w-full min-h-[44px] px-gutter-md py-2.5 rounded-full font-label text-label-lg transition-all duration-state-change text-center focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary ${
                     service.isUrgent
                       ? 'bg-accent text-on-accent hover:opacity-90'
                       : 'bg-surface-ice text-primary hover:bg-primary hover:text-on-primary'
@@ -55,7 +55,7 @@ export function ServicesSection({ onSelectServiceForBooking }: ServicesSectionPr
                 <button
                   type="button"
                   onClick={() => onSelectServiceForBooking(service.title)}
-                  className="font-label text-label-sm text-on-surface-variant hover:text-primary transition-colors duration-state-change py-gutter-xs cursor-pointer focus-visible:outline-none focus-visible:underline"
+                  className="w-full min-h-[44px] inline-flex items-center justify-center px-gutter-md py-2 rounded-full font-label text-label-sm text-primary hover:bg-surface-ice transition-colors duration-state-change cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary"
                 >
                   Agendar este servicio →
                 </button>
