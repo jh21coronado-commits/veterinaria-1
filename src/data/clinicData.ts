@@ -52,13 +52,13 @@ export const CLINIC_CONTACT = {
 } as const;
 
 export const HERO_IMAGE = {
-  url: 'https://lh3.googleusercontent.com/aida/ALJJyrBL2x1h50K7iFwao1qem0ZU3KzHUY8V_0bv04Ml-rpumgXxu6yamJDbxMDqJa3oYMDfPpCFTfna76ge0xftHTXj_Wef08wgX_kT-k3X33THcoAXUno366PDBOPGzSIEWteeZOIXNDTeOsmzjmY-1XhznrFkOoDonHCfSgWIzSs8z9Xsc5oEkzl77lLwfdqxaVFDpcnEPY7Rd7gJhrwb25OzBIMqktgOjCDH0FjZPdAPzq3z5fO7',
-  alt: 'Médico veterinario de Clínica Sanimal sonriendo junto a un perro feliz y un gato tranquilo',
+  url: '/assets/aistudio/Screenshot_46_fefbaa43.jpg',
+  alt: 'Médica veterinaria de Clínica Sanimal examinando con cuidado a un bulldog inglés en consulta',
 };
 
 export const ABOUT_IMAGE = {
-  url: 'https://lh3.googleusercontent.com/aida/ALJJyrCNd9HsuyFI2RucoZ_rh7k0VdTNVDiVpSCVfhWixvlkB9xrzcbkKc7Wf9DBuF0xLD92_iPJqhWLZKNGZYeqH7ctXOE8gF6OpaQ9u3NkvZrylwSunY5dQH0oqs1yJeBnK6zpssU_bjqT7ZciHMdpIH3mHojZarKAXq-qGfw8Z__jrAY5HwpshkZ7V6yne_e0p9zyvVxUJYN9NPzBc0FJ7_yJhfDqXRnp2C5W0VxQTX6AC-4fvEY77Wj0aBI',
-  alt: 'Equipo médico veterinario de Sanimal atendiendo con delicadeza a una mascota en un consultorio luminoso',
+  url: '/assets/aistudio/Screenshot_52_a343c949.jpg',
+  alt: 'Paciente bulldog francés recibiendo terapia de rehabilitación y fisioterapia veterinaria en Clínica Sanimal',
 };
 
 export const TRUST_PILLARS: TrustPillar[] = [

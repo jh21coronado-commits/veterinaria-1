@@ -12,6 +12,7 @@ export function AboutClinicSection() {
               <ResilientImage
                 src={ABOUT_IMAGE.url}
                 alt={ABOUT_IMAGE.alt}
+                className="w-full h-full object-cover object-[50%_20%]"
                 fallbackLabel="Equipo Médico Sanimal"
               />
             </div>

@@ -67,6 +67,7 @@ export function HeroSection() {
                 <ResilientImage
                   src={HERO_IMAGE.url}
                   alt={HERO_IMAGE.alt}
+                  className="w-full h-full object-cover object-top"
                   fallbackLabel="Clínica Veterinaria Sanimal"
                   eager
                 />
